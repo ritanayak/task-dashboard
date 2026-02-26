@@ -2,7 +2,7 @@
 
 A simple **Task Manager Dashboard** built with **React + TypeScript**, featuring task management, filtering, sorting, drag-and-drop reordering, and dark/light mode.
 
----
+
 
 ## Features
 
@@ -23,41 +23,58 @@ A simple **Task Manager Dashboard** built with **React + TypeScript**, featuring
 
 task-dashboard/
     ├── src/
+    
     │   ├── components/
+    
     │   │   ├── TaskList/
+    
     │   │   │   ├── TaskList.tsx
+    
     │   │   │   └── TaskItem.tsx
+    
     │   │   ├── TaskForm/
+    
     │   │   │   └── TaskForm.tsx
+    
     │   │   ├── TaskFilter/
+    
     │   │   │   └── TaskFilter.tsx
+    
     │   │   └── Dashboard/
+    
     │   │       └── Dashboard.tsx
+    
     │   ├── types/
+    
     │   │   └── index.ts
+    
     │   ├── utils/
+    
     │   │   └── taskUtils.ts
+    
     │   ├── App.tsx
+    
     ├── main.tsx
+    
     └── package.json
 
     
----
 
 ## Setup Instructions
 
-1. **Clone the repository:**
-   ```bash
+1. Clone the repository:
+   
    git clone <repository-url>
+   
    cd task-dashboard
 
-2. Install dependencies:
+3. Install dependencies:
 
      npm create vite@latest
 
       cd task-dashboard
 
-3. Run the project:
+4. Run the project:
 
    npm run dev
 
@@ -113,7 +130,7 @@ task-dashboard/
 
      * Location: src/components/TaskFilter/TaskFilter.tsx
 
-    * Props:
+     * Props:
 
     interface TaskFilterProps {
   filters: TaskFilters;
@@ -150,7 +167,7 @@ task-dashboard/
 
    * Description:
 
-            Renders all tasks with drag-and-drop support. Calls parent functions for status change, deletion, and reorder.
+      Renders all tasks with drag-and-drop support and calls parent functions for status change, deletion, and reorder.
 
   * TaskItem
 
@@ -171,13 +188,13 @@ task-dashboard/
 
  * Utility Functions
 
-       * Location: src/utils/taskUtils.ts
+    * Location: src/utils/taskUtils.ts
 
-       * Functions:
+    * Functions:
 
-            - filterTasks(tasks, filters) → Returns tasks matching search, status, and priority
+       - filterTasks(tasks, filters) → Returns tasks matching search, status, and priority
 
-            - sortTasks(tasks, sortBy) → Sorts tasks by priority or due date
+        - sortTasks(tasks, sortBy) → Sorts tasks by priority or due date
 
     * Types
 
