@@ -19,9 +19,10 @@ A simple **Task Manager Dashboard** built with **React + TypeScript**, featuring
 
 ---
 
-## Project Structure
+# Project Structure
 
 task-dashboard/
+
     ├── src/
     
     │   ├── components/
@@ -60,7 +61,7 @@ task-dashboard/
 
     
 
-## Setup Instructions
+# Setup Instructions
 
 1. Clone the repository:
    
@@ -74,9 +75,9 @@ task-dashboard/
 
       cd task-dashboard
 
-4. Run the project:
+ 4. Run the project:
 
-   npm run dev
+      npm run dev
 
 # Component Documentation
 
